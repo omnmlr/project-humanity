@@ -2,12 +2,16 @@
 
 Built by humanity. For humanity.
 
-**Founding question:** At equal contributor and reviewer time, does deliberate assignment and independent checking produce more useful and reliable results than a self-serve issue queue?
+**Founding question:** At equal contributor and reviewer time, can scheduling, independent checks and correction records produce more trustworthy public-interest work than a self-serve issue queue?
 
-- [Founding mission: Nigeria staple-price evidence](missions/food-prices.md): evidence receipts, a real unresolved source conflict, and exact reproducibility instructions.
-- [Collective research precedents](PRECEDENTS.md): relevant institutions and software, what already works, and what is still unproven.
-- [Coordination and evidence design](DESIGN.md): candidate architecture, capacity-aware assignment, review, and correction.
-- [Pilot participation](ONBOARDING.md): a scoped contribution on a phone, no code or credentials needed.
-- [Institutional foundation](INSTITUTION.md): proposed charter, growth triggers, funding diligence and preliminary naming screen.
+| Start here | Status |
+|---|---|
+| [Manifesto](MANIFESTO.md) and [proposed charter, funding and names](INSTITUTION.md) | Draft for discussion, not adopted governance or legal status. |
+| [Founding mission: Nigeria staple-price evidence](missions/food-prices.md) | Historical source text checked and reproduced. Real unresolved discrepancy preserved, not an independent market survey. |
+| [Contribution workflow](../workflow/README.md), [phone intake](ONBOARDING.md) and [independent review](INDEPENDENT-REVIEW.md) | Working offline prototype and reproducible replay. No enrolled human cohort. |
+| [Precedents](PRECEDENTS.md) and [coordination design](DESIGN.md) | Comparative research and initial design, not a claim of technical novelty. |
+| [Coordination simulator](coordination/README.md) and [attribution stress test](incentives/README.md) | Executable, repeated synthetic experiments, including negative results. No proof of real-world advantage. |
+| [Prospective pilot protocol](PILOT-PROTOCOL.md) | Next empirical test. No recruitment or launch yet. |
+| [Stage gates and interoperability](ROADMAP.md) and [volunteer compute/open AI](OPEN-AI.md) | Conditions for moving beyond local tools, not deployed infrastructure. |
 
-A separate source reading confirms Enugu’s historical ₦2,600/kg loose local rice figure and two conflicting values in the same official report for the April 2025 national yam price. This is one-source evidence, not independent market measurement. No source conflict has been silently resolved. No permanent identity, governance model, architecture or launch is established by these notes.
+Evidence labels: proposed, source-checked, independently reproduced at the method level, disputed, corrected. Agreement across pages and files from one publisher is not independent measurement. AI agreement cannot establish scientific proof. Subsequent corrections supplement dated records and should not erase prior disagreements.

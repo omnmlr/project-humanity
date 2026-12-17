@@ -1,0 +1,74 @@
+{
+  "method": "Historical published facts replayed with synthetic actor IDs. Real-world independent human workflow not yet exercised.",
+  "source": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1229/Selected_Food_Report_Apr25.pdf",
+  "rice": {
+    "members": [
+      {
+        "task": "enugu-rice-panel",
+        "revision": 1,
+        "locator": "Printed page 6, national rice panel, Enugu highest (not national value)"
+      },
+      {
+        "task": "enugu-rice-summary",
+        "revision": 1,
+        "locator": "Printed page 4, state profile, local rice highest state"
+      }
+    ],
+    "unit": "NGN per kg",
+    "source": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1229/Selected_Food_Report_Apr25.pdf",
+    "edition_sha256": null,
+    "edition_basis": "source-url-only-not-byte-pinned",
+    "evidence_scope": "distinct locators in one source; neither value adjudicated",
+    "status": "within-source-agreement",
+    "claim_hold": false,
+    "readings": [
+      {
+        "task": "enugu-rice-panel",
+        "revision": 1,
+        "locator": "Printed page 6, national rice panel, Enugu highest (not national value)",
+        "value": "2600"
+      },
+      {
+        "task": "enugu-rice-summary",
+        "revision": 1,
+        "locator": "Printed page 4, state profile, local rice highest state",
+        "value": "2600"
+      }
+    ]
+  },
+  "yam": {
+    "members": [
+      {
+        "task": "national-yam-panel",
+        "revision": 1,
+        "locator": "Printed page 6, national yam panel, April 2025 value"
+      },
+      {
+        "task": "national-yam-summary",
+        "revision": 1,
+        "locator": "Printed page 3, executive summary, national 1 kg yam"
+      }
+    ],
+    "unit": "NGN per kg",
+    "source": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1229/Selected_Food_Report_Apr25.pdf",
+    "edition_sha256": null,
+    "edition_basis": "source-url-only-not-byte-pinned",
+    "evidence_scope": "distinct locators in one source; neither value adjudicated",
+    "status": "within-source-conflict",
+    "claim_hold": true,
+    "readings": [
+      {
+        "task": "national-yam-panel",
+        "revision": 1,
+        "locator": "Printed page 6, national yam panel, April 2025 value",
+        "value": "2240.08"
+      },
+      {
+        "task": "national-yam-summary",
+        "revision": 1,
+        "locator": "Printed page 3, executive summary, national 1 kg yam",
+        "value": "2249.08"
+      }
+    ]
+  }
+}

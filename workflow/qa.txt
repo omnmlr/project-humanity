@@ -1,0 +1,17 @@
+test_compare_links_only_same_url_and_operator_digest (test_workflow.WorkflowTest.test_compare_links_only_same_url_and_operator_digest) ... ok
+test_disagreement_and_correction_survive (test_workflow.WorkflowTest.test_disagreement_and_correction_survive) ... ok
+test_distinct_reviewer_and_blind_intake (test_workflow.WorkflowTest.test_distinct_reviewer_and_blind_intake) ... ok
+test_expiry_prevents_stale_submission_after_reacquire (test_workflow.WorkflowTest.test_expiry_prevents_stale_submission_after_reacquire) ... ok
+test_negative_and_unreadable_are_distinct (test_workflow.WorkflowTest.test_negative_and_unreadable_are_distinct) ... ok
+test_priority_skill_time_and_review_queue (test_workflow.WorkflowTest.test_priority_skill_time_and_review_queue) ... ok
+test_public_url_and_decimal_input (test_workflow.WorkflowTest.test_public_url_and_decimal_input) ... ok
+test_publisher_conflict_distinct_from_reviewer_conflict (test_workflow.WorkflowTest.test_publisher_conflict_distinct_from_reviewer_conflict) ... ok
+test_release_only_matching_assignment (test_workflow.WorkflowTest.test_release_only_matching_assignment) ... ok
+test_simultaneous_leases_do_not_duplicate (test_workflow.WorkflowTest.test_simultaneous_leases_do_not_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.725s
+
+OK
+
+Actual v1 CLI database upgraded to schema 2 twice; original task preserved.

@@ -1,0 +1,4 @@
+Scenario       Raw bad top3  Weight bad top3  False raw  False accepted  False credit  Useful credits  Ring badge  Phone  Expert  Compute
+base                  66.7%            66.7%      75.0%           41.5%          3.3%            53.0       17.0% 100.0%  100.0%   100.0%
+review_capture        66.7%            69.3%      75.0%           55.9%         28.4%            53.0      100.0% 100.0%  100.0%   100.0%
+hard_capture          66.7%            69.3%      75.0%           57.4%         33.4%            53.0      100.0% 100.0%  100.0%   100.0%
